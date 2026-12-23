@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>리사이클 워즈 · 해양 연구 기지</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas></canvas>
+    <div id="lobby">
+      <header>
+        <b class="logo"><i>♻︎</i> ECO ARENA</b><button id="guide">?　게임 방법</button>
+      </header>
+      <main>
+        <small>O C E A N　 B A T T L E　 /　 1 V 1</small>
+        <h1>리사이클<br /><em>워즈</em></h1>
+        <div class="stack">
+          <button class="primary" id="ai"><span>▶</span> AI 대전 <span>›</span></button>
+          <button id="friends">
+            <svg viewBox="0 0 24 24" width="25" height="25" fill="currentColor">
+              <circle cx="8" cy="7" r="4" />
+              <circle cx="18" cy="8" r="3" />
+              <path d="M1 20v-3a7 5 0 0 1 14 0v3M17 20v-4q0-2-2-3 8-1 8 5v2" />
+            </svg>
+            친구와 대전 <span>›</span>
+          </button>
+        </div>
+      </main>
+      <footer><span id="status">서버 연결 중</span><b>01　/　산호섬 연구 기지</b></footer>
+    </div>
+    <div id="hud" hidden>
+      <div id="top"></div>
+      <div id="task"></div>
+      <div id="labels"></div>
+      <div id="cross">+</div>
+      <div id="blood"></div>
+      <div id="message"></div>
+      <div id="life"></div>
+      <div id="hotbar"></div>
+      <div id="info"></div>
+      <div id="controls">WASD 이동　 우클릭 건설　 좌클릭 발사　 R 투척　 H 도움말　 Esc 메뉴</div>
+    </div>
+    <div id="overlay" hidden><section id="panel"></section></div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
